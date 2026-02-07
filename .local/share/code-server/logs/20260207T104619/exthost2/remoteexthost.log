@@ -1,0 +1,16 @@
+2026-02-07 11:47:16.057 [info] Extension host with pid 11574 started
+2026-02-07 11:47:16.058 [info] Lock '/vercel/share/.local/share/code-server/User/workspaceStorage/795ab704/vscode.lock': Lock acquired.
+2026-02-07 11:47:16.380 [info] ExtensionService#_doActivateExtension vercel.v0-bridge, startup: true, activationEvent: '*'
+2026-02-07 11:47:16.389 [info] ExtensionService#_doActivateExtension vscode.npm, startup: true, activationEvent: 'workspaceContains:package.json'
+2026-02-07 11:47:17.231 [info] Eager extensions activated
+2026-02-07 11:47:17.231 [info] ExtensionService#_doActivateExtension bradlc.vscode-tailwindcss, startup: false, activationEvent: 'onStartupFinished'
+2026-02-07 11:47:24.031 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:json'
+2026-02-07 11:47:24.032 [info] ExtensionService#_doActivateExtension vscode.extension-editing, startup: false, activationEvent: 'onLanguage:json'
+2026-02-07 11:47:24.032 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:json'
+2026-02-07 11:47:24.032 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-02-07 11:47:24.032 [info] ExtensionService#_doActivateExtension Vue.volar, startup: false, activationEvent: 'onLanguage'
+2026-02-07 11:57:06.179 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2026-02-07 11:59:39.444 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:javascript'
+2026-02-07 11:59:39.444 [info] ExtensionService#_doActivateExtension svelte.svelte-vscode, startup: false, activationEvent: 'onLanguage:javascript'
+2026-02-07 12:02:45.835 [info] ExtensionService#_doActivateExtension vscode.css-language-features, startup: false, activationEvent: 'onLanguage:css'
+2026-02-07 12:15:58.875 [info] ExtensionService#_doActivateExtension vscode.simple-browser, startup: false, activationEvent: 'onOpenExternalUri:https'

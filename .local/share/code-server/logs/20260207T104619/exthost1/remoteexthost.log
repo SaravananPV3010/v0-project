@@ -1,0 +1,15 @@
+2026-02-07 10:46:33.733 [info] Extension host with pid 710 started
+2026-02-07 10:46:33.735 [info] Lock '/vercel/share/.local/share/code-server/User/workspaceStorage/795ab704/vscode.lock': Lock acquired.
+2026-02-07 10:46:34.080 [info] ExtensionService#_doActivateExtension vercel.v0-bridge, startup: true, activationEvent: '*'
+2026-02-07 10:46:34.089 [info] ExtensionService#_doActivateExtension vscode.npm, startup: true, activationEvent: 'workspaceContains:package.json'
+2026-02-07 10:46:34.187 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-02-07 10:46:34.187 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-02-07 10:46:34.188 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-02-07 10:46:34.188 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-02-07 10:46:34.188 [info] ExtensionService#_doActivateExtension Vue.volar, startup: false, activationEvent: 'onLanguage'
+2026-02-07 10:46:34.869 [info] Eager extensions activated
+2026-02-07 10:46:34.869 [info] ExtensionService#_doActivateExtension bradlc.vscode-tailwindcss, startup: false, activationEvent: 'onStartupFinished'
+2026-02-07 10:46:41.267 [info] ExtensionService#_doActivateExtension vscode.extension-editing, startup: false, activationEvent: 'onLanguage:json'
+2026-02-07 11:46:58.489 [info] Extension host terminating: received terminate message from renderer
+2026-02-07 11:46:58.490 [info] Lock '/vercel/share/.local/share/code-server/User/workspaceStorage/795ab704/vscode.lock': Marking the lockfile as scheduled to be released in 6000 ms.
+2026-02-07 11:46:58.507 [info] Extension host with pid 710 exiting with code 0

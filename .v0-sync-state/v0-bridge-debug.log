@@ -1,0 +1,45 @@
+2026-02-07T10:46:34.457Z Extension activating...
+2026-02-07T10:46:34.459Z Callback URL configured: https://callback.v0.app/code-server?v0ChatId=f4POaKOGJMD&v0UserId=QEO1NvHDV8taZ3cSDn5G47oB
+2026-02-07T10:46:34.461Z Extension activated
+2026-02-07T10:46:34.462Z API server started successfully
+2026-02-07T10:46:34.462Z Sending event: code_server_ready
+2026-02-07T10:46:34.866Z Event sent successfully: code_server_ready
+2026-02-07T10:46:35.067Z node_modules symlink ensured
+2026-02-07T10:46:35.440Z onDidChangeTextDocument: /vercel/share/.local/share/code-server/User/settings.json (0 changes)
+2026-02-07T10:46:35.440Z checkAndShowDirtyNotification called
+2026-02-07T10:46:35.440Z no dirty files, hiding notification
+2026-02-07T10:46:35.440Z hideDirtyNotification called - hiding status bar item
+2026-02-07T10:46:35.441Z onDidChangeTextDocument: /vercel/share/.local/share/code-server/User/settings.json (0 changes)
+2026-02-07T10:46:35.441Z checkAndShowDirtyNotification called
+2026-02-07T10:46:35.441Z no dirty files, hiding notification
+2026-02-07T10:46:35.441Z hideDirtyNotification called - hiding status bar item
+2026-02-07T10:46:35.441Z onDidSaveTextDocument: /vercel/share/.local/share/code-server/User/settings.json
+2026-02-07T10:46:35.441Z relative path: /vercel/share/.local/share/code-server/User/settings.json
+2026-02-07T10:46:35.441Z Sending event: file_saved
+2026-02-07T10:46:35.724Z Event sent successfully: file_saved
+2026-02-07T10:46:35.724Z hideDirtyNotification called - hiding status bar item
+2026-02-07T10:46:35.725Z triggerSync called
+2026-02-07T10:46:35.772Z rsync completed
+2026-02-07T10:46:35.772Z Sending event: sync_preview_complete
+2026-02-07T10:46:36.039Z Event sent successfully: sync_preview_complete
+2026-02-07T10:46:54.908Z setReadonlyMode: false, reason: undefined
+2026-02-07T10:46:54.908Z Wrote workspace settings: {}
+2026-02-07T10:47:16.758Z setReadonlyMode: true, reason: AI is generating code...
+2026-02-07T10:47:16.758Z Wrote workspace settings: {"files.readonlyInclude":{"**/*":true}}
+2026-02-07T10:50:52.201Z setReadonlyMode: false, reason: undefined
+2026-02-07T10:50:52.202Z Wrote workspace settings: {}
+2026-02-07T11:47:16.671Z Extension activating...
+2026-02-07T11:47:16.674Z Callback URL configured: https://callback.v0.app/code-server?v0ChatId=f4POaKOGJMD&v0UserId=QEO1NvHDV8taZ3cSDn5G47oB
+2026-02-07T11:47:16.675Z Extension activated
+2026-02-07T11:47:16.676Z API server started successfully
+2026-02-07T11:47:16.677Z Sending event: code_server_ready
+2026-02-07T11:47:16.683Z node_modules symlink ensured
+2026-02-07T11:47:17.074Z Event sent successfully: code_server_ready
+2026-02-07T11:47:29.695Z setReadonlyMode: true, reason: AI is generating code...
+2026-02-07T11:47:29.696Z Wrote workspace settings: {"files.readonlyInclude":{"**/*":true}}
+2026-02-07T11:48:38.622Z setReadonlyMode: false, reason: undefined
+2026-02-07T11:48:38.622Z Wrote workspace settings: {}
+2026-02-07T11:51:55.819Z setReadonlyMode: true, reason: AI is generating code...
+2026-02-07T11:51:55.819Z Wrote workspace settings: {"files.readonlyInclude":{"**/*":true}}
+2026-02-07T11:53:02.324Z setReadonlyMode: false, reason: undefined
+2026-02-07T11:53:02.325Z Wrote workspace settings: {}
